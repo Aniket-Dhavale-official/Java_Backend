@@ -13,6 +13,16 @@
         <url-pattern>/message</url-pattern>
     </servlet-mapping>
 
+    <servlet>
+        <servlet-name>Add</servlet-name>
+        <servlet-class>com.example.Add</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>Add</servlet-name>
+        <url-pattern>/add</url-pattern>
+    </servlet-mapping>
+
     <welcome-file-list>
         <welcome-file>index.html</welcome-file>
     </welcome-file-list>

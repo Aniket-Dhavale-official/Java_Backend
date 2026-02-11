@@ -8,6 +8,7 @@ import java.io.PrintWriter;
 
 public class Add extends HttpServlet {
     public void doGet(HttpServletRequest req, HttpServletResponse res) throws IOException {
-
+        PrintWriter out = res.getWriter();
+        out.println("Second servlet called");
     }
 }
