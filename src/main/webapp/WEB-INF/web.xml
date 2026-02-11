@@ -3,14 +3,15 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
                              https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd" version="6.0">
 
+    <!-- Servlet definitions and mappings -->
     <servlet>
-        <servlet-name>Message</servlet-name>
-        <servlet-class>com.example.Message</servlet-class>
+        <servlet-name>Message</servlet-name>        <!-- Classname -->
+        <servlet-class>com.example.Message</servlet-class>        <!-- package of the servlet class -->
     </servlet>
 
     <servlet-mapping>
-        <servlet-name>Message</servlet-name>
-        <url-pattern>/message</url-pattern>
+        <servlet-name>Message</servlet-name>        <!-- Classname -->
+        <url-pattern>/message</url-pattern>        <!-- Route used -->
     </servlet-mapping>
 
     <servlet>
